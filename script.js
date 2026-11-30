@@ -1,17 +1,17 @@
 // ATRIBUTOS DO PERSONAGEM
 
 const atributos = [
-    "Força física",
-    "Destreza",
-    "Velocidade",
-    "Furtividade",
-    "Intelecto",
-    "Concentração",
-    "Resistência",
-    "Vontade",
-    "Intimidação",
-    "Carisma",
-    "Observação"
+    "Força física 8",
+    "Destreza 7",
+    "Velocidade 0",
+    "Furtividade 0",
+    "Intelecto 5",
+    "Concentração 7",
+    "Resistência 7",
+    "Vontade 7",
+    "Intimidação 0",
+    "Carisma 4",
+    "Observação 5"
 ];
 
 // CRIANDO OS ATRIBUTOS NA TELA
