@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JoJo RPG - Noah Windsor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>JOJO'S BIZARRE RPG</h1>
+        <p>Character Profile</p>
+    </header>
+
+    <main class="ficha">
+
+        <!-- PERFIL -->
+        <section class="perfil">
+            <div>
+                <h2>Noah Windsor</h2>
+                <p>23 anos | Inglês | Nível 1</p>
+                <p>Altura: 192 cm</p>
+            </div>
+
+            <div class="retrato">
+                <img src="noah.png"
+                     alt="Retrato de Noah Windsor">
+            </div>
+        </section>
+
+        <!-- STATUS -->
+        <section class="status">
+            <h2>Status</h2>
+
+            <label>Vida: <span id="vidaTexto">20/20</span></label>
+            <input type="number" id="vidaAtual" value="20">
+
+            <label>Experiência</label>
+            <input type="number" id="exp" value="0">
+        </section>
+
+        <!-- ATRIBUTOS -->
+        <section class="atributos">
+            <h2>Atributos</h2>
+
+            <div id="listaAtributos"></div>
+
+            <p>
+                Pontos utilizados:
+                <span id="pontosUsados">0</span>/50
+            </p>
+        </section>
+
+        <!-- STAND -->
+        <section class="stand">
+            <h2>Stand</h2>
+            <p>Nome: A definir</p>
+            <p>Habilidades: A definir</p>
+        </section>
+
+        <!-- INVENTÁRIO -->
+        <section class="inventario">
+            <h2>Inventário</h2>
+
+            <input
+                type="text"
+                id="novoItem"
+                placeholder="Nome do objeto">
+
+            <button onclick="adicionarItem()">
+                Adicionar item
+            </button>
+
+            <ul id="listaInventario"></ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

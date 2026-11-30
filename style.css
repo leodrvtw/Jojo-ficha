@@ -1,0 +1,119 @@
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #171317;
+    color: #eee5dc;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+    color: #d6ae64;
+    border-bottom: 2px solid #8e263c;
+    margin-bottom: 30px;
+}
+
+/* FICHA */
+
+.ficha {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* SEÇÕES */
+
+section {
+    background: #282027;
+    border: 1px solid #79513c;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #d6ae64;
+    border-bottom: 1px solid #8e263c;
+    padding-bottom: 8px;
+}
+
+/* PERFIL */
+
+.perfil {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.retrato img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border: 2px solid #d6ae64;
+    border-radius: 8px;
+}
+
+/* INPUTS */
+
+input {
+    background: #171317;
+    color: white;
+    border: 1px solid #79513c;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px;
+    max-width: 100%;
+}
+
+/* BOTÕES */
+
+button {
+    background: #8e263c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b13a53;
+}
+
+/* ATRIBUTOS */
+
+.atributo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #493b40;
+    padding: 8px 0;
+}
+
+.atributo input {
+    width: 65px;
+    text-align: center;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .perfil {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .retrato img {
+        width: 140px;
+        height: 170px;
+    }
+}
